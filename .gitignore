@@ -1,0 +1,7 @@
+# capturas de revisão e prévias de design (não fazem parte do site)
+.impeccable/
+previa/
+# configuração local do editor
+.claude/settings.local.json
+__pycache__/
+*.pyc
