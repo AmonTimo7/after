@@ -37,7 +37,7 @@ destaque e frete por CEP. Journal com matérias de estilo e guia de combinaçõe
 
 ## Capabilities and Constraints
 
-- Nome: "AFTER" (03/12/2026; antes "AFTER", "Vittoria Pestana", "Vitória Pestana" e "Vênus").
+- Nome: "AFTER" (03/12/2026; antes "Vittoria Audace", "Vittoria Pestana", "Vitória Pestana" e "Vênus").
 - Em aberto: logo, plataforma de venda e pagamento,
   faixa de preço (preços ficam "R$ 000" até ser definida), origem da fabricação, fotos definitivas.
 - No protótipo, sacola, frete e pagamento são simulados no navegador; nada é cobrado.

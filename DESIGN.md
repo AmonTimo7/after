@@ -1,6 +1,6 @@
 # DESIGN.md — Loja de Roupas | Editorial Luxo Europeu em Bordô
 
-> Nome: **AFTER** (03/12/2026; antes "AFTER", "Vittoria Pestana", "Vitória Pestana" e "Vênus"). Assinatura: AFTER em caixa alta espaçada no cabeçalho, "After" grande no rodapé e monograma AF, sempre na Cormorant Garamond
+> Nome: **AFTER** (03/12/2026; antes "Vittoria Audace", "Vittoria Pestana", "Vitória Pestana" e "Vênus"). Assinatura: AFTER em caixa alta espaçada no cabeçalho, "After" grande no rodapé e monograma AF, sempre na Cormorant Garamond
 > Direção aprovada: **A — Editorial Luxo**, com curadoria de moda de estilo europeu.
 
 ## 1. Conceito
